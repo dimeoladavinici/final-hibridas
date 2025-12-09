@@ -1,0 +1,11 @@
+Juan Pedro Di meola
+Escuela Da Vinci. Desarrollo y diseño web. Final Apps Hibridas
+DNI 44417543
+
+
+Variables entorno:
+
+MONGO_URI=mongodb://localhost:27017/alfajoresDB
+JWT_SECRET=SuperClaveUltraSecreta123
+JWT_EXPIRES=2h
+PORT=4000
